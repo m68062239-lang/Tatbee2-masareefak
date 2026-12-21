@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f2f5f4;
+  color: #14231e;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+main {
+  max-width: 420px;
+  margin: auto;
+  padding: 16px;
+}
+
+header {
+  background: linear-gradient(135deg, #0f6b50, #0a4433);
+  color: white;
+  padding: 28px 24px;
+  border-radius: 24px;
+  box-shadow: 0 10px 24px rgba(15, 107, 80, 0.3);
+}
+header b {
+  display: block;
+  font-size: 42px;
+  margin-top: 4px;
+}
+
+#summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 14px;
+}
+#summary p {
+  margin: 0;
+  background: white;
+  padding: 12px;
+  border-radius: 14px;
+  border-right: 4px solid #0f6b50;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+input,
+select,
+button {
+  padding: 14px;
+  font: inherit;
+  border: 1px solid #d5dfda;
+  border-radius: 14px;
+  background: white;
+}
+input:focus,
+select:focus {
+  outline: 2px solid #0f6b50;
+}
+
+button {
+  background: #0f6b50;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:active {
+  transform: scale(0.97);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.delete {
+  background: #fdecea;
+  color: #b3261e;
+  padding: 8px 14px;
+}
+
+#send {
+  width: 100%;
+}
+.money {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.money span {
+  position: absolute;
+  bottom: -60px;
+  font-size: 32px;
+  opacity: 0.35;
+  animation: float 14s linear infinite;
+}
+
+.money span:nth-child(1) {
+  left: 5%;
+}
+.money span:nth-child(2) {
+  left: 18%;
+  animation-delay: -4s;
+}
+.money span:nth-child(3) {
+  left: 31%;
+  animation-delay: -9s;
+}
+.money span:nth-child(4) {
+  left: 43%;
+  animation-delay: -2s;
+}
+.money span:nth-child(5) {
+  left: 56%;
+  animation-delay: -11s;
+}
+.money span:nth-child(6) {
+  left: 68%;
+  animation-delay: -6s;
+}
+.money span:nth-child(7) {
+  left: 80%;
+  animation-delay: -13s;
+}
+.money span:nth-child(8) {
+  left: 90%;
+  animation-delay: -8s;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .money {
+    display: none;
+  }
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(160deg, #d8f3e6, #9fd8c0);
+  color: #14231e;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
