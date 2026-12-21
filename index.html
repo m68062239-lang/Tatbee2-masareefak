@@ -5,32 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>مصاريفي</title>
   <link rel="stylesheet" href="n.css">
+  <link rel="manifest" href="manifest.json"><!-- جديد -->
+  <meta name="theme-color" content="#0f6b50">
+  <link rel="icon" href="icon-192.png">
 </head>
-<div id="summary"></div>
 <body>
-    <div class="money" aria-hidden="true">
-  <span>💵</span><span>🪙</span><span>💰</span><span>🧾</span>
-  <span>💳</span><span>🪙</span><span>💵</span><span>🛒</span>
-</div>
+  <div class="money" aria-hidden="true"><span>💵</span><span>🪙</span><span>💰</span><span>🧾</span><span>💳</span><span>🪙</span><span>💵</span><span>🛒</span></div>
   <main>
     <header>مصاريف آخر ٧ أيام <b id="total"></b></header>
-
+    <div id="summary"></div>
     <form id="form">
       <input id="amount" type="number" min="1" step="any" placeholder="المبلغ" required>
       <input id="what" placeholder="صرفتهم في إيه؟" required>
-      <select id="category">
-        <option>أكل</option>
-        <option>مواصلات</option>
-        <option>فواتير</option>
-        <option>تانية</option>
-      </select>
+      <select id="category"><option>أكل</option><option>مواصلات</option><option>فواتير</option><option>تانية</option></select>
       <button>ضيف</button>
     </form>
-
     <ul id="list"></ul>
     <button id="send">ابعت تقرير الأسبوع على واتساب</button>
   </main>
-
   <script src="b.js"></script>
 </body>
 </html>
